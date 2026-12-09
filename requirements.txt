@@ -1,9 +1,8 @@
-﻿streamlit==1.66.1
+﻿
+streamlit==1.66.1
 numpy
 Pillow
 opencv-python-headless
 scikit-learn==1.7.2
 joblib==1.6.0
 tensorflow==2.21.0
-torch==2.15.0
-transformers==5.27.0
